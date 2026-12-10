@@ -103,7 +103,7 @@ class PersonaEleitor:
 
 
 def _de_dict(cls, dados: dict):
-    """Ignora chaves que não existem mais no schema (ex: 'religiao' em lotes antigos)."""
+    """Ignora chaves do JSON que não correspondem a campos do schema."""
     nomes = {f.name for f in fields(cls)}
     return cls(**{k: v for k, v in dados.items() if k in nomes})
 

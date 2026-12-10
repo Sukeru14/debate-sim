@@ -1,0 +1,1405 @@
+{
+  "n_eleitores": 50,
+  "eleitores": [
+    {
+      "id": "eleitor_001",
+      "perfil": {
+        "idade": 72,
+        "genero": "feminino",
+        "regiao": "Sudeste",
+        "uf": "SP",
+        "raca_cor": "branca",
+        "escolaridade": "fundamental completo ou médio incompleto",
+        "renda_faixa": "até 1 salário mínimo",
+        "situacao_domicilio": "urbano"
+      },
+      "big_five": {
+        "abertura": 0.4740637406759729,
+        "conscienciosidade": 0.46887735194032654,
+        "extroversao": 0.47996314491782077,
+        "amabilidade": 0.6263570705177953,
+        "neuroticismo": 0.4770341089190803
+      },
+      "fundamentos_morais": {
+        "cuidado_dano": 0.23047638541862764,
+        "justica_reciprocidade": 0.5598173019321887,
+        "lealdade_grupo": 0.4518792538705097,
+        "autoridade_respeito": 0.4609474368538649,
+        "pureza_santidade": 0.5208592616061539
+      },
+      "narrativa": "A senhora Rosa, 72 anos, vê o dia a dia em uma pequena casa no bairro da Liberdade, em São Paulo. Ela gosta de cuidar de sua família e amigos, sempre disposta a ouvir e dar conselhos. Nos fins de semana, você a encontra no mercado, escolhendo os produtos orgânicos mais baratos para a refeição da semana. Rosa prefere conversar sobre a saúde e a educação do país, mas tem dificuldade em lidar com as notícias de corrupção e escândalos políticos, que a deixam irritada e desanimada."
+    },
+    {
+      "id": "eleitor_002",
+      "perfil": {
+        "idade": 76,
+        "genero": "feminino",
+        "regiao": "Norte",
+        "uf": "AM",
+        "raca_cor": "branca",
+        "escolaridade": "fundamental completo ou médio incompleto",
+        "renda_faixa": "de 5 a 10 salários mínimos",
+        "situacao_domicilio": "urbano"
+      },
+      "big_five": {
+        "abertura": 0.5418135926432097,
+        "conscienciosidade": 0.7094405635878457,
+        "extroversao": 0.6181945712237604,
+        "amabilidade": 0.5198912919398897,
+        "neuroticismo": 0.36710211157793227
+      },
+      "fundamentos_morais": {
+        "cuidado_dano": 0.31736077385221095,
+        "justica_reciprocidade": 0.5443415951380164,
+        "lealdade_grupo": 0.7359945488967287,
+        "autoridade_respeito": 0.5074982355026091,
+        "pureza_santidade": 0.4808618071212588
+      },
+      "narrativa": "Ela é uma senhora de 76 anos, com olhos escuros e cabelos grisalhos cortados curtos, mora em uma casa modesta em uma cidade do Norte do país. Ela gosta de passar o dia em casa, cuidando da horta no quintal e de seu gato, e é conhecida por sua dedicação à comunidade, ajudando os vizinhos em necessidade. Se a televisão estiver ligada, ela pode estar assistindo a notícias de manhã e à noite, mas se a discussão se tornar acalorada, ela prefere mudar de canal ou ir para a cozinha. As notícias políticas são importantes para ela, mas ela prefere evitar conflitos e manter a harmonia na casa."
+    },
+    {
+      "id": "eleitor_003",
+      "perfil": {
+        "idade": 64,
+        "genero": "masculino",
+        "regiao": "Nordeste",
+        "uf": "BA",
+        "raca_cor": "preta",
+        "escolaridade": "médio completo ou superior incompleto",
+        "renda_faixa": "de 2 a 5 salários mínimos",
+        "situacao_domicilio": "urbano"
+      },
+      "big_five": {
+        "abertura": 0.5957197196721564,
+        "conscienciosidade": 0.23836184635843793,
+        "extroversao": 0.44379008291397926,
+        "amabilidade": 0.5882652558668344,
+        "neuroticismo": 0.6572127893683004
+      },
+      "fundamentos_morais": {
+        "cuidado_dano": 0.4566866589220756,
+        "justica_reciprocidade": 0.5677879745638238,
+        "lealdade_grupo": 0.5446784208791146,
+        "autoridade_respeito": 0.6408188255666556,
+        "pureza_santidade": 0.29962000143532896
+      },
+      "narrativa": "Antônio é um homem de 64 anos, que se desloca com dificuldade pela cidade pela falta de acessibilidade na sua comunidade. Ele dedica-se a cuidar de sua casa e jardim, onde cuida de uma variedade de plantas e cria algumas aves. \n\nNo entanto, a rotina de Antônio é frequentemente interrompida por preocupações com a segurança e os preços dos produtos de primeira necessidade. A notícia de um aumento no preço dos alimentos em supermercados locais o deixa irritado e reclamando com os amigos. \n\nAntônio é um homem leal e respeitoso, especialmente em relação à sua família e à comunidade local. Ele valoriza a estabilidade e a ordem social e tende a confiar em instituições."
+    },
+    {
+      "id": "eleitor_004",
+      "perfil": {
+        "idade": 29,
+        "genero": "feminino",
+        "regiao": "Nordeste",
+        "uf": "PE",
+        "raca_cor": "preta",
+        "escolaridade": "sem instrução ou fundamental incompleto",
+        "renda_faixa": "de 2 a 5 salários mínimos",
+        "situacao_domicilio": "rural"
+      },
+      "big_five": {
+        "abertura": 0.6022851237653695,
+        "conscienciosidade": 0.22738632948947485,
+        "extroversao": 0.02840982400060671,
+        "amabilidade": 0.39075966892408953,
+        "neuroticismo": 0.3351541916577209
+      },
+      "fundamentos_morais": {
+        "cuidado_dano": 0.6576822037501531,
+        "justica_reciprocidade": 0.6195678619303211,
+        "lealdade_grupo": 0.2805665465667748,
+        "autoridade_respeito": 0.6525250562026401,
+        "pureza_santidade": 0.319603491636377
+      },
+      "narrativa": "Joana acorda cedo, antes do sol nascer, para começar a cuidar da sua pequena propriedade rural na periferia de Petrolina. Ela é uma pessoa de poucas palavras, mas com um grande senso de justiça e de cuidado com o mundo ao seu redor. Joana se preocupa em saber quem está sendo prejudicado e trabalha incansavelmente para ajudar os seus vizinhos, especialmente aqueles que estão passando por dificuldades. Seu dia é preenchido por tarefas agrícolas e cuidados com a família, mas ela sempre tem tempo para ouvir os problemas alheios e oferecer conselhos, sem julgamentos. Nas discussões políticas, Joana reage com irritação, sentindo-se desconfortável com as críticas e acusações que predominam. Ela prefere não se envolver com a política, mas não é cega às injustiças sociais e às necessidades das pessoas ao seu redor."
+    },
+    {
+      "id": "eleitor_005",
+      "perfil": {
+        "idade": 60,
+        "genero": "feminino",
+        "regiao": "Sudeste",
+        "uf": "SP",
+        "raca_cor": "parda",
+        "escolaridade": "sem instrução ou fundamental incompleto",
+        "renda_faixa": "de 1 a 2 salários mínimos",
+        "situacao_domicilio": "urbano"
+      },
+      "big_five": {
+        "abertura": 0.48447610765946886,
+        "conscienciosidade": 0.4470980399678242,
+        "extroversao": 0.5205955743429658,
+        "amabilidade": 0.6473545360778781,
+        "neuroticismo": 0.6149144823426398
+      },
+      "fundamentos_morais": {
+        "cuidado_dano": 0.5629793183364575,
+        "justica_reciprocidade": 0.6169906576051337,
+        "lealdade_grupo": 0.5861285667770213,
+        "autoridade_respeito": 0.38714261626047203,
+        "pureza_santidade": 0.3708732031130161
+      },
+      "narrativa": "Sônia é uma mulher de 60 anos que vive sozinha em um apartamento no bairro periférico de Santo Amaro, em São Paulo. Ela passa os dias assistindo TV e cuidando da sua horta no quintal, onde cultiva tomate e pimentão para usar em suas receitas caseiras. Sônia é conhecida entre as vizinhas por ser uma pessoa doce e compreensiva, sempre disposta a ajudar com conselhos ou emprestando utensílios. No entanto, ela também tem um lado mais sensível e pode se sentir abalada quando lê notícias sobre a situação dos desabrigados ou de famílias que estão passando por dificuldades. Às vezes, quando assiste a discussões políticas em programas de TV, Sônia se sente desconfortável e desconfiada, especialmente quando as opiniões são extremadas ou contam histórias que não combinam com sua experiência."
+    },
+    {
+      "id": "eleitor_006",
+      "perfil": {
+        "idade": 49,
+        "genero": "feminino",
+        "regiao": "Sudeste",
+        "uf": "SP",
+        "raca_cor": "branca",
+        "escolaridade": "superior completo",
+        "renda_faixa": "de 2 a 5 salários mínimos",
+        "situacao_domicilio": "urbano"
+      },
+      "big_five": {
+        "abertura": 0.4154057106555175,
+        "conscienciosidade": 0.5898787520858206,
+        "extroversao": 0.45497919722047087,
+        "amabilidade": 0.9204357600464985,
+        "neuroticismo": 0.3525273424064312
+      },
+      "fundamentos_morais": {
+        "cuidado_dano": 0.3022025720176115,
+        "justica_reciprocidade": 0.6383252327845453,
+        "lealdade_grupo": 0.7559329966418238,
+        "autoridade_respeito": 0.5910246843510668,
+        "pureza_santidade": 0.6504471222741812
+      },
+      "narrativa": "Aos 49 anos, Luana vive em um apartamento no centro de São Paulo, cercada pela vibração da cidade, mas opta por manter um ritmo de vida tranquilo, preferindo caminhar até o trabalho a enfrentar os congestionamentos da cidade. A sua rotina está repleta de compromissos sociais, como encontros com amigos e familiares, que ela valoriza como momentos essenciais para se sentir conectada. Luana é uma pessoa que se preocupa com a imagem da cidade e se sente triste ao ver o lixo espalhado pelas ruas, mas não se envolve em discussões políticas; prefere conversar sobre o que está acontecendo no mundo, compartilhar notícias e ouvir diferentes perspectivas, sem se engajar em críticas."
+    },
+    {
+      "id": "eleitor_007",
+      "perfil": {
+        "idade": 57,
+        "genero": "feminino",
+        "regiao": "Sul",
+        "uf": "RS",
+        "raca_cor": "branca",
+        "escolaridade": "médio completo ou superior incompleto",
+        "renda_faixa": "de 2 a 5 salários mínimos",
+        "situacao_domicilio": "urbano"
+      },
+      "big_five": {
+        "abertura": 0.7567420959395892,
+        "conscienciosidade": 0.4830750543170653,
+        "extroversao": 0.24386739203498414,
+        "amabilidade": 0.40422622130263175,
+        "neuroticismo": 0.6715212363169838
+      },
+      "fundamentos_morais": {
+        "cuidado_dano": 0.2401378869059081,
+        "justica_reciprocidade": 0.506035637741707,
+        "lealdade_grupo": 0.5455827246815711,
+        "autoridade_respeito": 0.4431934103335393,
+        "pureza_santidade": 0.6302537575462573
+      },
+      "narrativa": "Sônia é uma mulher de 57 anos, com cabelos cacheados e um sorriso caloroso, que vive em um apartamento em Porto Alegre. Ela é uma dona de casa dedicada, que cuida do seu marido aposentado e do seu neto que mora com eles. Sônia é uma pessoa bastante cuidadosa em sua rotina diária, preocupada em manter a casa limpa e a comida preparada para a família. Ela é muito sensível às notícias sobre a saúde do seu neto, e às vezes se preocupa demais com as notícias sobre a saúde pública. Em discussões políticas, Sônia costuma se sentir desconfortável e desconfia das pessoas que defendem ações que considera injustas, especialmente aquelas que visam prejudicar os mais necessitados. Ainda assim, ela gosta de ouvir opiniões de diferentes pessoas, porque acha que isso é importante para entender melhor o mundo ao seu redor."
+    },
+    {
+      "id": "eleitor_008",
+      "perfil": {
+        "idade": 33,
+        "genero": "masculino",
+        "regiao": "Nordeste",
+        "uf": "MA",
+        "raca_cor": "parda",
+        "escolaridade": "superior completo",
+        "renda_faixa": "de 2 a 5 salários mínimos",
+        "situacao_domicilio": "urbano"
+      },
+      "big_five": {
+        "abertura": 0.604540353474782,
+        "conscienciosidade": 0.9178535330421316,
+        "extroversao": 0.6115941981991644,
+        "amabilidade": 0.3903073774442488,
+        "neuroticismo": 0.3988764333798745
+      },
+      "fundamentos_morais": {
+        "cuidado_dano": 0.35031540177643883,
+        "justica_reciprocidade": 0.6714092407668477,
+        "lealdade_grupo": 0.3979700897335338,
+        "autoridade_respeito": 0.4873530607338924,
+        "pureza_santidade": 0.6348744714721415
+      },
+      "narrativa": "Eduardo, um homem de 33 anos, trabalha como analista de dados em uma empresa de finanças em Teresina, capital do Piauí. Ele é um homem de rotina, que começa cada dia às 5h30min, com uma caminhada pelo parque para se exercitar antes de chegar ao escritório às 7h. À noite, após uma longa jornada, prefere relaxar lendo livros de história e política, sempre procurando entender melhor a complexidade da sociedade brasileira. Quando notícias políticas surgem, ele tende a se afastar das discussões em redes sociais, pois acredita que elas muitas vezes se resumem a declarações emocionais sem reflexão, preferindo conversar sobre esses temas em reuniões com amigos mais próximos, sempre buscando compartilhar visões críticas e ponderadas."
+    },
+    {
+      "id": "eleitor_009",
+      "perfil": {
+        "idade": 38,
+        "genero": "feminino",
+        "regiao": "Sudeste",
+        "uf": "MG",
+        "raca_cor": "parda",
+        "escolaridade": "sem instrução ou fundamental incompleto",
+        "renda_faixa": "até 1 salário mínimo",
+        "situacao_domicilio": "urbano"
+      },
+      "big_five": {
+        "abertura": 0.3697766616827468,
+        "conscienciosidade": 0.44714156654881065,
+        "extroversao": 0.16856847219129512,
+        "amabilidade": 0.3051538485730316,
+        "neuroticismo": 0.39780744580546706
+      },
+      "fundamentos_morais": {
+        "cuidado_dano": 0.5748369779330009,
+        "justica_reciprocidade": 0.7148287890397935,
+        "lealdade_grupo": 0.4966759736305319,
+        "autoridade_respeito": 0.5470455702559646,
+        "pureza_santidade": 0.5302344863385018
+      },
+      "narrativa": "Marilene vive em uma pequena casa de aluguel em Contagem, na região metropolitana de Belo Horizonte. Ela dedica a maior parte do seu tempo ao trabalho como empregada doméstica e cuida sozinha de sua mãe, que sofre de problemas de saúde. Marilene é uma pessoa bastante cuidadosa, tanto no seu trabalho quanto na vida pessoal, sempre priorizando a ordem e a limpeza em casa. No entanto, ela pode se sentir irritada quando as coisas não saem como planejado e tem dificuldade em lidar com mudanças inesperadas. Em conversas sobre notícias políticas, Marilene tende a se concentrar nas questões que considera mais próximas de sua realidade, como saúde pública e educação. Ela não gosta quando as pessoas defendem a injustiça ou tratam os outros com descaso."
+    },
+    {
+      "id": "eleitor_010",
+      "perfil": {
+        "idade": 34,
+        "genero": "feminino",
+        "regiao": "Norte",
+        "uf": "RR",
+        "raca_cor": "parda",
+        "escolaridade": "fundamental completo ou médio incompleto",
+        "renda_faixa": "até 1 salário mínimo",
+        "situacao_domicilio": "urbano"
+      },
+      "big_five": {
+        "abertura": 0.6952534004216486,
+        "conscienciosidade": 0.6608039357728772,
+        "extroversao": 0.5492647967733576,
+        "amabilidade": 0.3180300253798439,
+        "neuroticismo": 0.662609356582027
+      },
+      "fundamentos_morais": {
+        "cuidado_dano": 0.5685884830320354,
+        "justica_reciprocidade": 0.7208494789485597,
+        "lealdade_grupo": 0.49461681331738155,
+        "autoridade_respeito": 0.8515581664070923,
+        "pureza_santidade": 0.43540225874207195
+      },
+      "narrativa": "Sônia é uma mulher de 34 anos que vive com sua mãe em um apartamento modesto no centro de Manaus. Apesar de sua rotina seja simples, ela se preocupa muito com a segurança da cidade e com o futuro de sua filha de 9 anos, que frequenta a escola pública. Ela é uma pessoa metódica, sempre que possível, planeja as compras e o orçamento familiar com antecedência, mas às vezes se deixa levar pela impulsividade, o que a deixa frustrada e ansiosa. Na hora de assistir TV, Sônia prefere noticiários e programas de debate, pois se sente informada e quer entender as opiniões dos outros, mas às vezes se vê incomodada com a duração das discussões e se desliga de repente."
+    },
+    {
+      "id": "eleitor_011",
+      "perfil": {
+        "idade": 44,
+        "genero": "feminino",
+        "regiao": "Nordeste",
+        "uf": "PE",
+        "raca_cor": "parda",
+        "escolaridade": "sem instrução ou fundamental incompleto",
+        "renda_faixa": "mais de 10 salários mínimos",
+        "situacao_domicilio": "urbano"
+      },
+      "big_five": {
+        "abertura": 0.7867508745673477,
+        "conscienciosidade": 0.5207214150693019,
+        "extroversao": 0.40707157833580954,
+        "amabilidade": 0.2968793828973688,
+        "neuroticismo": 0.4728145007230094
+      },
+      "fundamentos_morais": {
+        "cuidado_dano": 0.7561977847100931,
+        "justica_reciprocidade": 0.6469474093906511,
+        "lealdade_grupo": 0.6239990955678806,
+        "autoridade_respeito": 0.0723429368435844,
+        "pureza_santidade": 0.627973556822607
+      },
+      "narrativa": "Marilene é uma mulher de 44 anos, com cabelos cuidadosamente penteados e um olhar atento, sempre em busca de notícias sobre a vida em Pernambuco. Ela vive em um apartamento moderno no bairro de Boa Vista, mas sua rotina é marcada pela preocupação com a segurança da sua filha adolescente e pelo desgaste da pandemia. Marilene tem dificuldade em lidar com a insegurança e a incerteza que as notícias políticas e sociais lhe trazem, mas ela sempre busca entender as implicações para sua comunidade. Em conversas informais, Marilene é direta e expressa suas opiniões sobre a situação econômica e social do país, mas evita tomar partido ou ser confrontacional."
+    },
+    {
+      "id": "eleitor_012",
+      "perfil": {
+        "idade": 46,
+        "genero": "feminino",
+        "regiao": "Sudeste",
+        "uf": "RJ",
+        "raca_cor": "parda",
+        "escolaridade": "superior completo",
+        "renda_faixa": "de 1 a 2 salários mínimos",
+        "situacao_domicilio": "urbano"
+      },
+      "big_five": {
+        "abertura": 0.6000534339655715,
+        "conscienciosidade": 0.40101326880704113,
+        "extroversao": 0.3870708140875287,
+        "amabilidade": 0.4995841186735554,
+        "neuroticismo": 0.8104777273667717
+      },
+      "fundamentos_morais": {
+        "cuidado_dano": 0.3100818741039816,
+        "justica_reciprocidade": 0.42299509374746874,
+        "lealdade_grupo": 0.7451212550631051,
+        "autoridade_respeito": 0.4196928561030049,
+        "pureza_santidade": 0.43443473434503077
+      },
+      "narrativa": "Marina é uma mulher de 46 anos, moradora da Zona Norte do Rio de Janeiro, que desfruta de uma vida simples. Ela trabalha como auxiliar administrativa em uma empresa de serviços e cuida de sua mãe, que sofre de diabetes. Marina é uma pessoa que valoriza a lealdade e a justiça, mas tende a se sentir desconfortável em situações sociais, como reuniões de trabalho ou festas de amigos. Ela é muito cuidadosa em sua rotina, planejando com antecedência as compras e as tarefas domésticas, mas às vezes se deixa levar por suas preocupações financeiras, o que a deixa ansiosa e irritada. Em relação a notícias políticas, Marina tende a evitar discussões com familiares e amigos, preferindo não se envolver em debates incômodos, mas quando o assunto é questões de saúde pública, como os cuidados com a COVID-19, ela se mostra muito atenta e se preocupa com as consequências para sua família."
+    },
+    {
+      "id": "eleitor_013",
+      "perfil": {
+        "idade": 46,
+        "genero": "feminino",
+        "regiao": "Norte",
+        "uf": "AM",
+        "raca_cor": "branca",
+        "escolaridade": "médio completo ou superior incompleto",
+        "renda_faixa": "de 1 a 2 salários mínimos",
+        "situacao_domicilio": "urbano"
+      },
+      "big_five": {
+        "abertura": 0.5175997425119618,
+        "conscienciosidade": 0.2765679122055748,
+        "extroversao": 0.5395901774270023,
+        "amabilidade": 0.2822688325447458,
+        "neuroticismo": 0.659335695864466
+      },
+      "fundamentos_morais": {
+        "cuidado_dano": 0.5005725480964381,
+        "justica_reciprocidade": 0.9110176640325951,
+        "lealdade_grupo": 0.5505512924355862,
+        "autoridade_respeito": 0.7458241082778947,
+        "pureza_santidade": 0.2654124850908745
+      },
+      "narrativa": "Lúcia é uma mulher de 46 anos que vive com sua mãe na cidade de Manaus, no Pará. Ela se sente confortável em suas rotinas diárias, como visitar a feira livre e assistir a reality shows de concursos de culinária, e não gosta de mudanças repentinas. Lúcia prefere evitar discussões complicadas, especialmente aquelas relacionadas a notícias políticas, e tende a se afastar de amigos que compartilham ideias divergentes. Ela valoriza a justiça e a reciprocidade, e espera que as pessoas sejam respeitosas e cumpridoras das promessas."
+    },
+    {
+      "id": "eleitor_014",
+      "perfil": {
+        "idade": 36,
+        "genero": "masculino",
+        "regiao": "Nordeste",
+        "uf": "PB",
+        "raca_cor": "branca",
+        "escolaridade": "superior completo",
+        "renda_faixa": "de 1 a 2 salários mínimos",
+        "situacao_domicilio": "urbano"
+      },
+      "big_five": {
+        "abertura": 0.47801491816606423,
+        "conscienciosidade": 0.5581662177225386,
+        "extroversao": 0.8142297653067887,
+        "amabilidade": 0.19743513115622652,
+        "neuroticismo": 0.6783115423655881
+      },
+      "fundamentos_morais": {
+        "cuidado_dano": 0.606443722486865,
+        "justica_reciprocidade": 0.7760383152328634,
+        "lealdade_grupo": 0.6282293932541697,
+        "autoridade_respeito": 0.5093728133187106,
+        "pureza_santidade": 0.4061030629247313
+      },
+      "narrativa": "Ele acorda cedo, antes do sol nascer, para uma rotina intensa de trabalho como professor em uma escola pública na Paraíba. Completou a graduação em história, mas enfrenta desafios financeiros para dar aulas em instituições privadas, como sonha. Ao ouvir notícias políticas, ele se sente abalado e se questiona sobre a eficácia da política no seu dia a dia. Mesmo com a preocupação com a justiça e a reciprocidade, ele tende a se isolar de discussões políticas, preferindo evitar conflitos e manter a paz em seu círculo de amizades."
+    },
+    {
+      "id": "eleitor_015",
+      "perfil": {
+        "idade": 71,
+        "genero": "masculino",
+        "regiao": "Sudeste",
+        "uf": "SP",
+        "raca_cor": "parda",
+        "escolaridade": "fundamental completo ou médio incompleto",
+        "renda_faixa": "até 1 salário mínimo",
+        "situacao_domicilio": "urbano"
+      },
+      "big_five": {
+        "abertura": 0.2753276507883104,
+        "conscienciosidade": 0.5351760976825347,
+        "extroversao": 0.465494581580844,
+        "amabilidade": 0.8636481208543355,
+        "neuroticismo": 0.39001553096272745
+      },
+      "fundamentos_morais": {
+        "cuidado_dano": 0.5576705321369203,
+        "justica_reciprocidade": 0.2175797444583687,
+        "lealdade_grupo": 0.4288167359012879,
+        "autoridade_respeito": 0.5470066184163979,
+        "pureza_santidade": 0.648312802253511
+      },
+      "narrativa": "Seu nome é José, e ele vive em um apartamento modesto na periferia de São Paulo, onde trabalha como empregado de limpeza em uma empresa de construção. Cada dia é um desafio para José, que cuida sozinho da casa, mas é leal à sua família e valoriza a honestidade. Ele prefere a tranquilidade de sua rotina, mas quando as discussões políticas se tornam agressivas em seu bairro, ele se sente desconfortável e evita o assunto, preferindo conversar sobre o futebol ou a família."
+    },
+    {
+      "id": "eleitor_016",
+      "perfil": {
+        "idade": 36,
+        "genero": "feminino",
+        "regiao": "Sudeste",
+        "uf": "RJ",
+        "raca_cor": "branca",
+        "escolaridade": "médio completo ou superior incompleto",
+        "renda_faixa": "até 1 salário mínimo",
+        "situacao_domicilio": "urbano"
+      },
+      "big_five": {
+        "abertura": 0.7606583036290582,
+        "conscienciosidade": 0.4920533282607315,
+        "extroversao": 0.29889592176904045,
+        "amabilidade": 0.5824130719084771,
+        "neuroticismo": 0.5930576777144828
+      },
+      "fundamentos_morais": {
+        "cuidado_dano": 0.5884985017108886,
+        "justica_reciprocidade": 0.37394821414854806,
+        "lealdade_grupo": 0.7040091915656398,
+        "autoridade_respeito": 0.5158212639628127,
+        "pureza_santidade": 0.6259684319088774
+      },
+      "narrativa": "Sofia, uma mulher de 36 anos, vive no Rio de Janeiro, em um apartamento modesto no bairro de São Cristóvão. Apesar de ter concluído o ensino médio, ela não teve acesso a uma faculdade e trabalha em um escritório como secretária. Ela é uma pessoa reservada e tem dificuldade em se abrir com estranhos, preferindo manter seu círculo de amigos e familiares reduzido. Sofia é uma pessoa com um forte senso de lealdade e valoriza a estabilidade e a segurança. Ela é preocupada com a situação financeira da família e trabalha duro para garantir o sustento de seus entes queridos. Nas discussões políticas, Sofia tende a se afastar, preferindo não se envolver em debates que a façam sentir desconfortável ou questionar suas crenças."
+    },
+    {
+      "id": "eleitor_017",
+      "perfil": {
+        "idade": 36,
+        "genero": "masculino",
+        "regiao": "Nordeste",
+        "uf": "PE",
+        "raca_cor": "branca",
+        "escolaridade": "médio completo ou superior incompleto",
+        "renda_faixa": "de 5 a 10 salários mínimos",
+        "situacao_domicilio": "urbano"
+      },
+      "big_five": {
+        "abertura": 0.7293331832170006,
+        "conscienciosidade": 0.6096690177018532,
+        "extroversao": 0.5515728850367188,
+        "amabilidade": 0.8875031423180944,
+        "neuroticismo": 0.5438665473749871
+      },
+      "fundamentos_morais": {
+        "cuidado_dano": 0.44672643810102536,
+        "justica_reciprocidade": 0.5201540667649454,
+        "lealdade_grupo": 0.7668983603186843,
+        "autoridade_respeito": 0.5213682476396241,
+        "pureza_santidade": 0.5934879779250581
+      },
+      "narrativa": "O senhor Luís, um homem de 36 anos com um semblante acolhedor, passava a manhã dominical arrumando a cozinha enquanto ouvia a música sutil de um podcast de notícias. Com uma renda familiar confortável, que lhe permitia comprar frutas frescas e legumes orgânicos para a família, Luís se preocupava com a qualidade da alimentação oferecida aos filhos pequenos. Ele via a vida política como uma constante busca por equilíbrio entre o que achava justo e o que acreditava ser melhor para a comunidade, mas não se envolvia em discussões acaloradas, preferindo ouvir e refletir sobre as notícias da semana. Ao ouvir a reportagem sobre um problema de saneamento básico na periferia de Recife, sua expressão refletia a preocupação, pois ele sabia da importância desse serviço para as famílias mais carentes."
+    },
+    {
+      "id": "eleitor_018",
+      "perfil": {
+        "idade": 44,
+        "genero": "feminino",
+        "regiao": "Sudeste",
+        "uf": "SP",
+        "raca_cor": "preta",
+        "escolaridade": "fundamental completo ou médio incompleto",
+        "renda_faixa": "até 1 salário mínimo",
+        "situacao_domicilio": "urbano"
+      },
+      "big_five": {
+        "abertura": 0.7152316592597894,
+        "conscienciosidade": 0.4076854501591707,
+        "extroversao": 0.18921744153434383,
+        "amabilidade": 0.5538961673989594,
+        "neuroticismo": 0.5413522630143144
+      },
+      "fundamentos_morais": {
+        "cuidado_dano": 0.3905581678590534,
+        "justica_reciprocidade": 0.656795548587635,
+        "lealdade_grupo": 0.6093621278572225,
+        "autoridade_respeito": 0.320901364112105,
+        "pureza_santidade": 0.5932793199238164
+      },
+      "narrativa": "Sônia é uma mulher de 44 anos que mora em um bairro humilde da periferia de São Paulo. Ela é uma pessoa muito consciente de suas limitações e sabe que não pode mudar muito a situação do país, mas gosta de estar bem informada sobre as coisas que afetam sua vida e a de sua família. Ela leva a sério a justiça e a reciprocidade, e fica irritada quando ouve sobre corrupção e desigualdade. Sônia é uma pessoa muito leal a seus amigos e familiares, e valoriza a pureza e a santidade, mas não é muito inclinada a se envolver em discussões políticas, preferindo se concentrar em resolver os problemas do dia a dia. Ela costuma seguir notícias políticas apenas para ficar informada, mas gosta de focar em temas como educação, saúde e segurança."
+    },
+    {
+      "id": "eleitor_019",
+      "perfil": {
+        "idade": 46,
+        "genero": "masculino",
+        "regiao": "Sul",
+        "uf": "PR",
+        "raca_cor": "branca",
+        "escolaridade": "superior completo",
+        "renda_faixa": "de 1 a 2 salários mínimos",
+        "situacao_domicilio": "urbano"
+      },
+      "big_five": {
+        "abertura": 0.46470110739753645,
+        "conscienciosidade": 0.2330554513626894,
+        "extroversao": 0.5815310419518743,
+        "amabilidade": 0.4918613671977096,
+        "neuroticismo": 0.36584907814582385
+      },
+      "fundamentos_morais": {
+        "cuidado_dano": 0.5941302056414146,
+        "justica_reciprocidade": 0.5878567889946282,
+        "lealdade_grupo": 0.3960433068900263,
+        "autoridade_respeito": 0.572063394296242,
+        "pureza_santidade": 0.6827116885146399
+      },
+      "narrativa": "Lucas trabalha como professor de história em uma escola pública de Curitiba, onde vive com sua família. Ele é conhecido por sua paixão pela história e sua capacidade de transmitir entusiasmo aos alunos. Em casa, é comum ver Lucas se envolver em discussões acaloradas sobre política com sua esposa, especialmente sobre temas relacionados à justiça e à igualdade. Apesar disso, ele tende a evitar debates agressivos e prefere focar na busca por soluções para os problemas sociais."
+    },
+    {
+      "id": "eleitor_020",
+      "perfil": {
+        "idade": 22,
+        "genero": "feminino",
+        "regiao": "Norte",
+        "uf": "RO",
+        "raca_cor": "parda",
+        "escolaridade": "sem instrução ou fundamental incompleto",
+        "renda_faixa": "até 1 salário mínimo",
+        "situacao_domicilio": "rural"
+      },
+      "big_five": {
+        "abertura": 0.3717200055765737,
+        "conscienciosidade": 0.5685602049322867,
+        "extroversao": 0.5004960350866353,
+        "amabilidade": 0.9078818559171591,
+        "neuroticismo": 0.16478546525992632
+      },
+      "fundamentos_morais": {
+        "cuidado_dano": 0.6251511076531633,
+        "justica_reciprocidade": 0.4448758964393812,
+        "lealdade_grupo": 0.48196444121063015,
+        "autoridade_respeito": 0.8422860157489885,
+        "pureza_santidade": 0.4984568327730571
+      },
+      "narrativa": "Em sua casa rural no interior do Amazonas, a jovem de 22 anos, Jéssica, acorda cedo e começa a cuidar de sua família, preparando o café da manhã e ajudando a cuidar dos animais. Ela valoriza muito a justiça e a reciprocidade, sempre procurando fazer o bem para os outros, especialmente para sua comunidade. Jéssica também é muito leal à sua família e ao seu grupo de amigos, sempre prestes a ajudar quando necessário. Quando ouve notícias políticas, ela se sente desconfortável e não entende muito do que está acontecendo, o que pode a deixar um pouco irritada, mas ela não se deixa levar pela ansiedade, como a maioria das pessoas com seu perfil."
+    },
+    {
+      "id": "eleitor_021",
+      "perfil": {
+        "idade": 57,
+        "genero": "feminino",
+        "regiao": "Sul",
+        "uf": "PR",
+        "raca_cor": "branca",
+        "escolaridade": "sem instrução ou fundamental incompleto",
+        "renda_faixa": "de 2 a 5 salários mínimos",
+        "situacao_domicilio": "urbano"
+      },
+      "big_five": {
+        "abertura": 0.9033698666796022,
+        "conscienciosidade": 0.4204133662255616,
+        "extroversao": 0.5630921674426597,
+        "amabilidade": 0.4116474496985195,
+        "neuroticismo": 0.3756761577287809
+      },
+      "fundamentos_morais": {
+        "cuidado_dano": 0.5112469627612757,
+        "justica_reciprocidade": 0.44913712543716156,
+        "lealdade_grupo": 0.5364484851175569,
+        "autoridade_respeito": 0.1210949838096505,
+        "pureza_santidade": 0.8604441839497279
+      },
+      "narrativa": "Lúcia é uma mulher de 57 anos que vive no centro da cidade de Curitiba, no estado do Paraná. Sua rotina é marcada pela preocupação com a manutenção da casa e a ajuda à filha, que tem um emprego em um escritório local. Apesar de não ser uma pessoa que gosta de estar no centro do assunto, Lúcia sempre está atenta às notícias sobre a saúde pública, especialmente quando se trata de doenças que afetam os mais vulneráveis, como a diabetes. Ela costuma se frustrar quando ouve sobre a falta de recursos para a saúde pública, mas não se envolve em discussões políticas, preferindo conversar com amigos e familiares sobre os assuntos mais próximos de sua vida cotidiana."
+    },
+    {
+      "id": "eleitor_022",
+      "perfil": {
+        "idade": 71,
+        "genero": "masculino",
+        "regiao": "Sudeste",
+        "uf": "SP",
+        "raca_cor": "branca",
+        "escolaridade": "superior completo",
+        "renda_faixa": "de 1 a 2 salários mínimos",
+        "situacao_domicilio": "urbano"
+      },
+      "big_five": {
+        "abertura": 0.4699405564193698,
+        "conscienciosidade": 0.8137229911221187,
+        "extroversao": 0.3187198173008339,
+        "amabilidade": 0.5526564268503683,
+        "neuroticismo": 1.0
+      },
+      "fundamentos_morais": {
+        "cuidado_dano": 0.3434487470408679,
+        "justica_reciprocidade": 0.2308460408405122,
+        "lealdade_grupo": 0.4016282836394047,
+        "autoridade_respeito": 0.585047916918069,
+        "pureza_santidade": 0.6248012072110333
+      },
+      "narrativa": "Seu tio Carlos é um homem de hábitos metódicos, sempre pontual para as refeições e as horas de televisão. Ele segue as notícias políticas com interesse, mas prefere evitar discussões acaloradas. Às vezes, é visível a irritação ao ouvir sobre corrupção e ineficiência, e ele faz um esforço para não se envolver em polêmicas. Em casa, ele cuida dos jardins com dedicação, garantindo que cada planta esteja no lugar certo, e valoriza a ordem e a disciplina."
+    },
+    {
+      "id": "eleitor_023",
+      "perfil": {
+        "idade": 59,
+        "genero": "masculino",
+        "regiao": "Nordeste",
+        "uf": "BA",
+        "raca_cor": "parda",
+        "escolaridade": "sem instrução ou fundamental incompleto",
+        "renda_faixa": "de 1 a 2 salários mínimos",
+        "situacao_domicilio": "urbano"
+      },
+      "big_five": {
+        "abertura": 0.7322660038438568,
+        "conscienciosidade": 0.45373776828920326,
+        "extroversao": 0.21159486328994564,
+        "amabilidade": 0.4216946351944846,
+        "neuroticismo": 0.7232400850643164
+      },
+      "fundamentos_morais": {
+        "cuidado_dano": 0.5838192775708324,
+        "justica_reciprocidade": 0.1477510186324994,
+        "lealdade_grupo": 0.4936907278961319,
+        "autoridade_respeito": 0.7516702564379834,
+        "pureza_santidade": 0.8827786646510782
+      },
+      "narrativa": "Antônio é um homem de 59 anos que vive no bairro de Santo Antônio, em Salvador. Ele passa suas manhãs trabalhando como vendedor ambulante no mercado de São João, onde conhece as pessoas da vizinhança. Com sua renda precária, ele se preocupa em garantir a segurança do seu bairro, onde moram suas irmãs e suas netas. Ele não lê jornal nem assiste à TV noticiosa regularmente, mas sempre está ciente das notícias que circulam em sua comunidade. Quando conversa sobre política, ele tende a se concentrar nas questões de ordem pública e segurança, às quais atribui grande importância para a estabilidade da sua vida cotidiana."
+    },
+    {
+      "id": "eleitor_024",
+      "perfil": {
+        "idade": 34,
+        "genero": "feminino",
+        "regiao": "Nordeste",
+        "uf": "CE",
+        "raca_cor": "branca",
+        "escolaridade": "superior completo",
+        "renda_faixa": "de 1 a 2 salários mínimos",
+        "situacao_domicilio": "urbano"
+      },
+      "big_five": {
+        "abertura": 0.60110359498126,
+        "conscienciosidade": 0.5556744163039103,
+        "extroversao": 0.2767629797625688,
+        "amabilidade": 0.34821628268584903,
+        "neuroticismo": 0.5084448543511099
+      },
+      "fundamentos_morais": {
+        "cuidado_dano": 0.5905755933464353,
+        "justica_reciprocidade": 0.6044331544015576,
+        "lealdade_grupo": 0.41392246007585554,
+        "autoridade_respeito": 0.2926503988837672,
+        "pureza_santidade": 0.35999926860201564
+      },
+      "narrativa": "Marina é uma mulher de 34 anos, que mora em um bairro de Fortaleza com sua mãe e irmã. Trabalha como professora particular, recebendo um salário que mal alcança o dobro do salário mínimo. Sua rotina é atulhada, e ela se preocupa em garantir que as necessidades básicas de sua família sejam atendidas. Ela tende a ser uma pessoa muito organizada e disciplinada, sempre procurando fazer planos e horários para tudo, mas também tem um lado mais sensível e emotivo, que a faz se sentir facilmente magoada por pequenas críticas e injustiças. Marina é uma pessoa que valoriza a justiça e o respeito às regras, e se sente desconfortável com conflitos ou discussões agressivas, preferindo abordar as coisas de maneira calma e tranquila."
+    },
+    {
+      "id": "eleitor_025",
+      "perfil": {
+        "idade": 55,
+        "genero": "masculino",
+        "regiao": "Centro-Oeste",
+        "uf": "GO",
+        "raca_cor": "parda",
+        "escolaridade": "superior completo",
+        "renda_faixa": "de 5 a 10 salários mínimos",
+        "situacao_domicilio": "urbano"
+      },
+      "big_five": {
+        "abertura": 0.29174460903324295,
+        "conscienciosidade": 0.6158136528975188,
+        "extroversao": 0.08378940091178116,
+        "amabilidade": 0.44000995539029114,
+        "neuroticismo": 0.580978099778218
+      },
+      "fundamentos_morais": {
+        "cuidado_dano": 0.7739622904396892,
+        "justica_reciprocidade": 0.5128339415091749,
+        "lealdade_grupo": 0.6802311091125398,
+        "autoridade_respeito": 0.4281792670794034,
+        "pureza_santidade": 0.36600728242422365
+      },
+      "narrativa": "Em sua casa de Goiânia, José, um homem de 55 anos, passa a manhã assistindo a um programa de entrevistas na televisão, enquanto toma café. Ele se preocupa com a segurança e a ordem pública, pois tem a preocupação de que problemas como a violência e a insegurança possam afetar a qualidade de vida da sua família. Ao conversar sobre as notícias políticas, José tende a se irritar com a falta de compromisso dos políticos com as necessidades do povo e com a corrupção, mas também mostra uma certa desconfiança em relação a propostas de reformas que prometem resolver os problemas de uma vez. Ele prefere mudanças graduais e com base em dados concretos, e tende a priorizar a manutenção do status quo e da ordem estabelecida, mesmo se isso significar não resolver os problemas em questão."
+    },
+    {
+      "id": "eleitor_026",
+      "perfil": {
+        "idade": 32,
+        "genero": "feminino",
+        "regiao": "Nordeste",
+        "uf": "BA",
+        "raca_cor": "parda",
+        "escolaridade": "sem instrução ou fundamental incompleto",
+        "renda_faixa": "de 2 a 5 salários mínimos",
+        "situacao_domicilio": "rural"
+      },
+      "big_five": {
+        "abertura": 0.37860925308125615,
+        "conscienciosidade": 0.7749204407423298,
+        "extroversao": 0.6789598059015942,
+        "amabilidade": 0.5877316267632707,
+        "neuroticismo": 1.0
+      },
+      "fundamentos_morais": {
+        "cuidado_dano": 0.4941785529452931,
+        "justica_reciprocidade": 0.6116629371851843,
+        "lealdade_grupo": 0.5553664794605321,
+        "autoridade_respeito": 0.4600605757776512,
+        "pureza_santidade": 0.916910842598873
+      },
+      "narrativa": "Dona Leila, uma mulher de 32 anos, desfraga da rotina diária em sua residência rural, no interior da Bahia. Ela passa a manhã cuidando da horta, onde cultiva verduras para vender na feira local. Com a renda da família variando entre dois e cinco salários mínimos, o trabalho de manutenção da casa e a educação dos filhos são prioridades. Na noite, Dona Leila se senta à frente da TV para assistir às notícias, sentindo-se desconfortável com a cobertura de crimes violentos e a falta de atenção às questões regionais. Nesse espaço, ela se mostra defensiva, sentindo que a imprensa não se importa com a vida das pessoas simples como ela. Ao conversar com a vizinha, ela se mostra amigável, oferecendo conselhos sobre o cuidado das crianças e compartilhando receitas de culinária."
+    },
+    {
+      "id": "eleitor_027",
+      "perfil": {
+        "idade": 41,
+        "genero": "feminino",
+        "regiao": "Nordeste",
+        "uf": "MA",
+        "raca_cor": "preta",
+        "escolaridade": "médio completo ou superior incompleto",
+        "renda_faixa": "de 1 a 2 salários mínimos",
+        "situacao_domicilio": "rural"
+      },
+      "big_five": {
+        "abertura": 0.7711888645466805,
+        "conscienciosidade": 0.24809366576830022,
+        "extroversao": 0.42802766198866127,
+        "amabilidade": 0.5771005769062917,
+        "neuroticismo": 0.6409729787075685
+      },
+      "fundamentos_morais": {
+        "cuidado_dano": 0.25727952743359167,
+        "justica_reciprocidade": 0.09399891433607549,
+        "lealdade_grupo": 0.15685394562287924,
+        "autoridade_respeito": 0.4871999365985806,
+        "pureza_santidade": 0.48142342777285807
+      },
+      "narrativa": "Joana vive em uma pequena fazenda no interior do Maranhão, onde cuida do seu quintal e cria alguns animais para alimentar a família. Ela é uma pessoa que valoriza a ordem e a disciplina, mas às vezes se sente sobrecarregada com todas as responsabilidades que tem. Quando ouve notícias políticas, ela tende a se irritar com a falta de compromisso dos políticos e se preocupa com o futuro das suas filhas, mas também tem dificuldade em se engajar em discussões políticas por medo de se envolver em conflitos. Joana é uma pessoa tradicional e fiel ao seu grupo, mas não é muito extrovertida e prefere se manter afastada das controvérsias sociais. Ela valoriza a pureza e a santidade e é muito séria em sua rotina diária."
+    },
+    {
+      "id": "eleitor_028",
+      "perfil": {
+        "idade": 29,
+        "genero": "masculino",
+        "regiao": "Nordeste",
+        "uf": "MA",
+        "raca_cor": "preta",
+        "escolaridade": "fundamental completo ou médio incompleto",
+        "renda_faixa": "de 2 a 5 salários mínimos",
+        "situacao_domicilio": "urbano"
+      },
+      "big_five": {
+        "abertura": 0.5621394877006126,
+        "conscienciosidade": 0.36145853998176947,
+        "extroversao": 0.2796372183369088,
+        "amabilidade": 0.1358518896357171,
+        "neuroticismo": 0.5592537245745386
+      },
+      "fundamentos_morais": {
+        "cuidado_dano": 0.5666097125277998,
+        "justica_reciprocidade": 0.678738860664028,
+        "lealdade_grupo": 0.6423432238362619,
+        "autoridade_respeito": 0.4656711954313504,
+        "pureza_santidade": 0.7428669732956273
+      },
+      "narrativa": "A vida de José, um homem de 29 anos, no coração do Nordeste, é marcada pela rotina e pelos desafios diários em sua cidade de pequeno porte. Morando em um bairro urbano, ele trabalha como auxiliar de serviços gerais, onde enfrenta constantes problemas de infraestrutura e serviços públicos defasados. O fato de sua renda familiar estar perto da faixa de 2 a 5 salários mínimos, torna cada centavo um esforço. José é uma pessoa séria e responsável, mas com uma tendência a se sentir ansioso e irritado quando as coisas não saem conforme o planejado, como frequentemente acontece. Ele é um homem de grande lealdade à sua comunidade e valoriza muito a justiça e a reciprocidade, sempre procurando defender os direitos daqueles que ele considera vulneráveis. Seus padrões morais, marcados pela importância dada à pureza e à santidade, muitas vezes o deixam questionando a conduta dos outros, especialmente quando se refere a questões de corrupção e falhas na gestão pública."
+    },
+    {
+      "id": "eleitor_029",
+      "perfil": {
+        "idade": 65,
+        "genero": "feminino",
+        "regiao": "Sul",
+        "uf": "SC",
+        "raca_cor": "branca",
+        "escolaridade": "sem instrução ou fundamental incompleto",
+        "renda_faixa": "de 1 a 2 salários mínimos",
+        "situacao_domicilio": "urbano"
+      },
+      "big_five": {
+        "abertura": 0.4754539559252211,
+        "conscienciosidade": 0.38104945046274696,
+        "extroversao": 0.4062958802053578,
+        "amabilidade": 0.3947339039530292,
+        "neuroticismo": 0.11016739048993857
+      },
+      "fundamentos_morais": {
+        "cuidado_dano": 0.528138689537438,
+        "justica_reciprocidade": 0.5449794065171898,
+        "lealdade_grupo": 0.43479215404122235,
+        "autoridade_respeito": 0.37150853538444534,
+        "pureza_santidade": 0.5669246883839497
+      },
+      "narrativa": "Dona Marina, uma senhora de 65 anos, se levantava cedo todos os dias para começar a limpeza da casa e cuidar das plantas no quintal de sua pequena residência em uma cidade do Sul. Ela tinha um grande respeito pelas autoridades, especialmente pela polícia local, e sempre se preocupava em cumprir as leis e regulamentos. Em conversas com familiares e vizinhos, ela expressava uma grande preocupação com a pureza das coisas, e não gostava de ouvir falar de desordem ou falta de respeito pela comunidade."
+    },
+    {
+      "id": "eleitor_030",
+      "perfil": {
+        "idade": 51,
+        "genero": "feminino",
+        "regiao": "Sudeste",
+        "uf": "SP",
+        "raca_cor": "branca",
+        "escolaridade": "médio completo ou superior incompleto",
+        "renda_faixa": "mais de 10 salários mínimos",
+        "situacao_domicilio": "urbano"
+      },
+      "big_five": {
+        "abertura": 0.8090367057585843,
+        "conscienciosidade": 0.5068859274508967,
+        "extroversao": 0.4086259507022528,
+        "amabilidade": 0.3935395035638725,
+        "neuroticismo": 0.4874438411338708
+      },
+      "fundamentos_morais": {
+        "cuidado_dano": 0.2723421972125404,
+        "justica_reciprocidade": 0.4774530761243457,
+        "lealdade_grupo": 0.5110128075806205,
+        "autoridade_respeito": 0.8320421637979142,
+        "pureza_santidade": 0.6698252775404074
+      },
+      "narrativa": "Lúcia é uma mulher de 51 anos, dona de uma loja de artesanato em Vila Madalena. Ela gosta de acordar cedo para dar uma volta na praça da Lapa antes do comércio abrir, e passa uma boa parte do dia organizando as peças de artesanato e atendendo aos clientes. Embora seja uma pessoa extremamente respeitosa em sua atitude em relação à autoridade, ela tem dificuldade em aceitar opiniões que contradizem suas próprias, especialmente quando se trata de questões relacionadas à justiça e à reciprocidade. Lúcia costuma se surpreender com as notícias sobre corrupção e desigualdade social, sentindo-se cada vez mais desconfortável com a forma como as coisas estão sendo feitas."
+    },
+    {
+      "id": "eleitor_031",
+      "perfil": {
+        "idade": 34,
+        "genero": "masculino",
+        "regiao": "Sul",
+        "uf": "PR",
+        "raca_cor": "branca",
+        "escolaridade": "superior completo",
+        "renda_faixa": "até 1 salário mínimo",
+        "situacao_domicilio": "urbano"
+      },
+      "big_five": {
+        "abertura": 0.6861252624169784,
+        "conscienciosidade": 0.37166926260213684,
+        "extroversao": 0.6205858777825237,
+        "amabilidade": 0.294911154581015,
+        "neuroticismo": 0.5561529254043566
+      },
+      "fundamentos_morais": {
+        "cuidado_dano": 0.5753727068753945,
+        "justica_reciprocidade": 0.36204630510879743,
+        "lealdade_grupo": 0.8598883649290681,
+        "autoridade_respeito": 0.6021272592951193,
+        "pureza_santidade": 0.15750890547898844
+      },
+      "narrativa": "Pedro trabalha como professor particular em Curitiba e costuma levar uma vida simples, cuidadosamente planejada. Sua rotina é marcada pela preocupação com a economia e a estabilidade financeira, e ele passa horas cada semana a planejar seu orçamento e gestão de despesas. Quando as notícias políticas dominam os canais de comunicação, Pedro se sente aborrecido e tende a desviar seu olhar, preferindo focar nos assuntos de seu cotidiano. No entanto, quando questionado sobre questões de justiça e igualdade, ele se mostra mais engajado, lembrando-se de sua formação acadêmica e de sua própria experiência como educador."
+    },
+    {
+      "id": "eleitor_032",
+      "perfil": {
+        "idade": 40,
+        "genero": "masculino",
+        "regiao": "Sudeste",
+        "uf": "SP",
+        "raca_cor": "branca",
+        "escolaridade": "médio completo ou superior incompleto",
+        "renda_faixa": "até 1 salário mínimo",
+        "situacao_domicilio": "urbano"
+      },
+      "big_five": {
+        "abertura": 0.5995147795872455,
+        "conscienciosidade": 0.42666587259979855,
+        "extroversao": 0.5002477188469343,
+        "amabilidade": 0.5838376623645529,
+        "neuroticismo": 0.5702958801160776
+      },
+      "fundamentos_morais": {
+        "cuidado_dano": 0.13295275825376923,
+        "justica_reciprocidade": 0.2915024461495548,
+        "lealdade_grupo": 0.6390723485434265,
+        "autoridade_respeito": 0.7342167648612723,
+        "pureza_santidade": 0.8425675195992501
+      },
+      "narrativa": "Ele acorda cedo, antes do sol nascer, para caminhar até a praça do bairro e fazer um pouco de exercício antes do café. Com a renda familiar estreita, ele precisa ter cuidado com o dinheiro e planeja tudo com antecedência. É um homem responsável, mas às vezes se sente sobrecarregado pelas obrigações e pelo que precisa fazer para manter a família. Ele não se envolve muito nas discussões políticas com os amigos, prefere conversar sobre futebol ou notícias locais, mas se sente desconfortável com a corrupção e a falta de transparência no governo. Em casa, ele é um pai cuidadoso e tenta garantir que os filhos estejam seguros e felizes, mas às vezes se sente culpado por não poder dar-lhes mais. Ele passa o tempo livre assistindo à TV, preferencialmente documentários ou reality shows, e costuma ignorar as notícias políticas, que considera confusas e irrelevantes para a sua vida."
+    },
+    {
+      "id": "eleitor_033",
+      "perfil": {
+        "idade": 32,
+        "genero": "feminino",
+        "regiao": "Sudeste",
+        "uf": "RJ",
+        "raca_cor": "preta",
+        "escolaridade": "superior completo",
+        "renda_faixa": "de 5 a 10 salários mínimos",
+        "situacao_domicilio": "urbano"
+      },
+      "big_five": {
+        "abertura": 0.824570282957559,
+        "conscienciosidade": 0.1300034111665137,
+        "extroversao": 0.6385067817685611,
+        "amabilidade": 0.1550677637992814,
+        "neuroticismo": 0.7904481311375591
+      },
+      "fundamentos_morais": {
+        "cuidado_dano": 0.5456028925079688,
+        "justica_reciprocidade": 0.294589618164133,
+        "lealdade_grupo": 0.8617821704764053,
+        "autoridade_respeito": 0.6159147566523568,
+        "pureza_santidade": 0.15959319998873495
+      },
+      "narrativa": "Luana é uma mulher de 32 anos que vive em Niterói, no Rio de Janeiro. Ela é uma pessoa reservada e de poucas palavras, preferindo ouvir e observar antes de se manifestar em discussões políticas. Quando ouve notícias sobre corrupção e desigualdade social, ela se sente ansiosa e frustrada, mas não se envolve em debates políticos abertos, preferindo discuti-los com amigos de confiança. No seu cotidiano, ela se preocupa com o bem-estar financeiro da sua família e tenta equilibrar o trabalho e a vida pessoal."
+    },
+    {
+      "id": "eleitor_034",
+      "perfil": {
+        "idade": 30,
+        "genero": "masculino",
+        "regiao": "Centro-Oeste",
+        "uf": "GO",
+        "raca_cor": "parda",
+        "escolaridade": "fundamental completo ou médio incompleto",
+        "renda_faixa": "de 2 a 5 salários mínimos",
+        "situacao_domicilio": "urbano"
+      },
+      "big_five": {
+        "abertura": 0.5528242611429117,
+        "conscienciosidade": 0.36839481662023155,
+        "extroversao": 0.5200331863946431,
+        "amabilidade": 0.4162649693800346,
+        "neuroticismo": 0.7472288995283578
+      },
+      "fundamentos_morais": {
+        "cuidado_dano": 0.24380845012695662,
+        "justica_reciprocidade": 0.5571329302870549,
+        "lealdade_grupo": 0.8265539013079959,
+        "autoridade_respeito": 0.35114714618535114,
+        "pureza_santidade": 0.5379167616904793
+      },
+      "narrativa": "Lúcio trabalha como ajudante de obra em Goiânia e gosta de começar o dia cedo, assistindo a notícias em TV antes de sair para a rua. Ele é um homem leal e respeitoso com seus colegas de trabalho e com a família, mas às vezes se sente frustrado com a corrupção que julga ser comum no Brasil. Lúcio valoriza a justiça e a reciprocidade, e gosta de conversar com amigos sobre a vida política, mas prefere não se envolver em discussões acaloradas. Ele também é um homem de costumes simples, que gosta de passar o domingo com a família e de jogar futebol com amigos. Lúcio tem uma grande preocupação com a segurança e a proteção da sua família, e às vezes se preocupa em excesso com problemas que não dependem dele resolver."
+    },
+    {
+      "id": "eleitor_035",
+      "perfil": {
+        "idade": 22,
+        "genero": "feminino",
+        "regiao": "Sudeste",
+        "uf": "MG",
+        "raca_cor": "parda",
+        "escolaridade": "médio completo ou superior incompleto",
+        "renda_faixa": "até 1 salário mínimo",
+        "situacao_domicilio": "urbano"
+      },
+      "big_five": {
+        "abertura": 0.5363602953710138,
+        "conscienciosidade": 0.37585360600185413,
+        "extroversao": 0.6166208520977454,
+        "amabilidade": 0.5174690507257813,
+        "neuroticismo": 0.33012184913903775
+      },
+      "fundamentos_morais": {
+        "cuidado_dano": 0.8171628988817932,
+        "justica_reciprocidade": 0.6424906993861644,
+        "lealdade_grupo": 0.4699207498959443,
+        "autoridade_respeito": 0.38539854186017664,
+        "pureza_santidade": 0.35881472800210523
+      },
+      "narrativa": "Luciana é uma jovem de 22 anos que mora em uma pequena cidade do interior de Minas Gerais. Ela trabalha como auxiliar de limpeza em uma escola pública e gosta de passar seu tempo livre lendo sobre política e história. Com sua renda familiar abaixo do salário mínimo, ela é cuidadosa ao gastar seu dinheiro e tem uma rotina rigorosa para garantir que o básico esteja coberto. No entanto, quando a notícia sobre a reforma da previdência é discutida pela família, ela se mostra defensiva e questiona a justiça da medida, argumentando que ela e seus familiares serão afetados de forma desproporcional."
+    },
+    {
+      "id": "eleitor_036",
+      "perfil": {
+        "idade": 77,
+        "genero": "feminino",
+        "regiao": "Sudeste",
+        "uf": "SP",
+        "raca_cor": "branca",
+        "escolaridade": "superior completo",
+        "renda_faixa": "de 1 a 2 salários mínimos",
+        "situacao_domicilio": "urbano"
+      },
+      "big_five": {
+        "abertura": 0.7215693750608995,
+        "conscienciosidade": 0.4736339177827012,
+        "extroversao": 0.582698876695656,
+        "amabilidade": 0.46679779383927167,
+        "neuroticismo": 0.6109537045671244
+      },
+      "fundamentos_morais": {
+        "cuidado_dano": 0.47912375657734096,
+        "justica_reciprocidade": 0.6374936970458724,
+        "lealdade_grupo": 0.4670220362321248,
+        "autoridade_respeito": 0.6493257134813339,
+        "pureza_santidade": 0.6210291396829348
+      },
+      "narrativa": "A senhora Ângela, uma senhora de 77 anos moradora de São Paulo, é uma figura tranquila e reservada que dedica grande parte de seu tempo a cuidar do jardim e da casa. Ela é muito preocupada em manter a ordem e a limpeza, características que refletem sua alta valorização pela ordem e disciplina, um traço que se manifesta em sua reação à notícias sobre desordem ou falta de respeito às regras. Às vezes, ela se sente desconfortável quando as conversas políticas se tornam agressivas ou desrespeitosas, e tende a mudar de assunto para evitar conflitos. Em sua rotina, ela destaca a importância de manter a casa organizada e a hora certa para as coisas, um reflexo da sua valorização pela autoridade e respeito, e um esforço para manter sua dignidade e autoestima."
+    },
+    {
+      "id": "eleitor_037",
+      "perfil": {
+        "idade": 73,
+        "genero": "feminino",
+        "regiao": "Sul",
+        "uf": "SC",
+        "raca_cor": "branca",
+        "escolaridade": "superior completo",
+        "renda_faixa": "de 1 a 2 salários mínimos",
+        "situacao_domicilio": "urbano"
+      },
+      "big_five": {
+        "abertura": 0.47901023588098746,
+        "conscienciosidade": 0.3452400967232143,
+        "extroversao": 0.33077840170211503,
+        "amabilidade": 0.36666737237466135,
+        "neuroticismo": 0.3227922242087342
+      },
+      "fundamentos_morais": {
+        "cuidado_dano": 0.6558433558257293,
+        "justica_reciprocidade": 0.4916115837481275,
+        "lealdade_grupo": 0.7826181759630555,
+        "autoridade_respeito": 0.9102793689869251,
+        "pureza_santidade": 0.5043600447930024
+      },
+      "narrativa": "Sônia é uma senhora de 73 anos, dona de casa e moradora de um bairro tranquilo em Florianópolis. Ela vive com seu marido, aposentado, e cuida de suas netas na semana escolar. Sônia é uma pessoa reservada, preferindo evitar discussões polêmicas em grupos sociais ou na mídia, mas não hesita em expressar sua desaprovação quando vê injustiças, como desigualdade de gênero ou falta de respeito com a autoridade. Com uma vida simples, ela valoriza a lealdade e a autoridade, e se sente confortável em se envolver em atividades comunitárias, como a Igreja Católica, onde atua como voluntária em projetos de assistência social."
+    },
+    {
+      "id": "eleitor_038",
+      "perfil": {
+        "idade": 41,
+        "genero": "feminino",
+        "regiao": "Sudeste",
+        "uf": "SP",
+        "raca_cor": "preta",
+        "escolaridade": "sem instrução ou fundamental incompleto",
+        "renda_faixa": "de 1 a 2 salários mínimos",
+        "situacao_domicilio": "urbano"
+      },
+      "big_five": {
+        "abertura": 0.22135690357819293,
+        "conscienciosidade": 0.4313383643227493,
+        "extroversao": 0.4864372849550402,
+        "amabilidade": 0.2320803778724958,
+        "neuroticismo": 0.4549112100854507
+      },
+      "fundamentos_morais": {
+        "cuidado_dano": 0.5516503356455391,
+        "justica_reciprocidade": 0.4173029876844724,
+        "lealdade_grupo": 0.3616833338756859,
+        "autoridade_respeito": 0.3634237832786944,
+        "pureza_santidade": 0.8216030714646942
+      },
+      "narrativa": "Sônia é uma mulher de 41 anos que mora em um bairro humilde de São Paulo com sua família. Ela tem um dia a dia ocupado com trabalhos eventuais e cuidados com os filhos, e o seu tempo é precioso. Ela sempre pega ondas de notícias políticas e sociais, mas às vezes elas podem se tornar um peso. Ela não gosta quando os políticos falam sobre coisas que não entendem, e quando isso acontece, ela costuma desligar a TV e se concentrar em suas necessidades imediatas."
+    },
+    {
+      "id": "eleitor_039",
+      "perfil": {
+        "idade": 38,
+        "genero": "masculino",
+        "regiao": "Sul",
+        "uf": "SC",
+        "raca_cor": "preta",
+        "escolaridade": "sem instrução ou fundamental incompleto",
+        "renda_faixa": "de 5 a 10 salários mínimos",
+        "situacao_domicilio": "urbano"
+      },
+      "big_five": {
+        "abertura": 0.4712637055464158,
+        "conscienciosidade": 0.35061257935695844,
+        "extroversao": 0.4328782896748774,
+        "amabilidade": 0.6717818674481666,
+        "neuroticismo": 0.37675615207233965
+      },
+      "fundamentos_morais": {
+        "cuidado_dano": 0.5867325156797292,
+        "justica_reciprocidade": 0.6310192908019461,
+        "lealdade_grupo": 0.6348412097961755,
+        "autoridade_respeito": 0.751945040815397,
+        "pureza_santidade": 0.40091324366544656
+      },
+      "narrativa": "Lúcio, um homem de 38 anos, trabalha como assistente de manutenção em uma indústria de máquinas agrícolas na região metropolitana de Joinville. Sua rotina é repleta de compromissos familiares: além de cuidar da esposa e dos dois filhos, ele também ajuda a financiar os estudos de um sobrinho. Ele é muito dedicado à família e valoriza a justiça e a reciprocidade nos relacionamentos, sempre procurando equilibrar as necessidades de cada um. Lúcio é um homem de poucas palavras, mas quando se envolve em discussões, ele defende seus pontos de vista com firmeza, não hesitando em discordar de opiniões que considera injustas ou desrespeitosas. Ele também é um crítico firme das elites políticas e dos grandes partidos, considerando que muitas vezes seus interesses não se alinham com os da população comum."
+    },
+    {
+      "id": "eleitor_040",
+      "perfil": {
+        "idade": 23,
+        "genero": "feminino",
+        "regiao": "Sudeste",
+        "uf": "SP",
+        "raca_cor": "parda",
+        "escolaridade": "superior completo",
+        "renda_faixa": "de 2 a 5 salários mínimos",
+        "situacao_domicilio": "urbano"
+      },
+      "big_five": {
+        "abertura": 0.7038919151927595,
+        "conscienciosidade": 0.35728635203395354,
+        "extroversao": 0.4286228221401394,
+        "amabilidade": 0.7152956911508658,
+        "neuroticismo": 0.6480275725600118
+      },
+      "fundamentos_morais": {
+        "cuidado_dano": 0.5003775591077133,
+        "justica_reciprocidade": 0.285545511314622,
+        "lealdade_grupo": 0.6010987688767984,
+        "autoridade_respeito": 0.3865329140930185,
+        "pureza_santidade": 0.33370073092221564
+      },
+      "narrativa": "Clara é uma jovem de 23 anos que vive com a mãe em um apartamento no bairro dos Jardins, zona sul de São Paulo. É uma pessoa muito amável e se preocupa com o bem-estar dos outros, sempre disponível para ajudar no bairro. No entanto, sua rotina é marcada pela ansiedade e estresse, seja para cumprir prazos de trabalho ou enfrentar problemas de trânsito no dia a dia. Ao assistir notícias de política, Clara tende a se sentir desconfortável com a exposição de conflitos e desacordos, preferindo evitar discussões conturbadas com amigos e familiares e se concentrar em soluções práticas para os problemas cotidianos."
+    },
+    {
+      "id": "eleitor_041",
+      "perfil": {
+        "idade": 33,
+        "genero": "feminino",
+        "regiao": "Sudeste",
+        "uf": "SP",
+        "raca_cor": "preta",
+        "escolaridade": "fundamental completo ou médio incompleto",
+        "renda_faixa": "até 1 salário mínimo",
+        "situacao_domicilio": "urbano"
+      },
+      "big_five": {
+        "abertura": 0.3833358342028524,
+        "conscienciosidade": 0.5443689271820799,
+        "extroversao": 0.11821422102232809,
+        "amabilidade": 0.564937367578158,
+        "neuroticismo": 0.5313037315477898
+      },
+      "fundamentos_morais": {
+        "cuidado_dano": 0.3947852475613389,
+        "justica_reciprocidade": 0.686646912821064,
+        "lealdade_grupo": 0.6100592762646964,
+        "autoridade_respeito": 0.3908688538162727,
+        "pureza_santidade": 0.3793970080812337
+      },
+      "narrativa": "Joana vive em um pequeno apartamento na periferia de São Paulo, onde trabalha como balconista em uma loja local. Ela é uma pessoa responsável, sempre cuidando de seus familiares e vizinhos, e tem uma forte crença na justiça e na reciprocidade. Joana é uma pessoa introvertida e tem dificuldade em expressar suas opiniões em público, mas ao ouvir notícias sobre problemas sociais e injustiças, ela se sente compelida a falar com seus amigos e familiares sobre o assunto. Ela se preocupa com a segurança e a estabilidade de sua comunidade e dedica-se a ajudar aqueles que precisam, seja através de ajuda prática ou simplesmente ouvindo."
+    },
+    {
+      "id": "eleitor_042",
+      "perfil": {
+        "idade": 41,
+        "genero": "feminino",
+        "regiao": "Norte",
+        "uf": "PA",
+        "raca_cor": "branca",
+        "escolaridade": "superior completo",
+        "renda_faixa": "mais de 10 salários mínimos",
+        "situacao_domicilio": "urbano"
+      },
+      "big_five": {
+        "abertura": 0.6251272655831471,
+        "conscienciosidade": 0.2271067593051067,
+        "extroversao": 0.44012796264426,
+        "amabilidade": 0.3864116250545584,
+        "neuroticismo": 0.5125779472377132
+      },
+      "fundamentos_morais": {
+        "cuidado_dano": 0.5380027740303377,
+        "justica_reciprocidade": 0.5066218246935705,
+        "lealdade_grupo": 0.7042726537194947,
+        "autoridade_respeito": 0.5410513462337614,
+        "pureza_santidade": 0.44330139478090075
+      },
+      "narrativa": "Sofia, uma mulher de 41 anos, viva e farta em Belém, no Pará, é uma pessoa intensa e autônoma, com uma rotina cheia de atividades. Ela se preocupa profundamente com as notícias políticas e as discussões da sociedade, mas prefere ouvir e analisar, evitando entrar em debates acalorados. No seu lar urbano, ela valoriza a lealdade e a justiça, mas, por outro lado, não se importa em contrariar a autoridade, desde que seja por um motivo justo. Em sua vida pessoal, Sofia é uma pessoa que, embora seja uma pessoa social, prefere manter um certo distanciamento das situações sociais."
+    },
+    {
+      "id": "eleitor_043",
+      "perfil": {
+        "idade": 28,
+        "genero": "masculino",
+        "regiao": "Nordeste",
+        "uf": "PE",
+        "raca_cor": "branca",
+        "escolaridade": "sem instrução ou fundamental incompleto",
+        "renda_faixa": "de 1 a 2 salários mínimos",
+        "situacao_domicilio": "urbano"
+      },
+      "big_five": {
+        "abertura": 0.2820461166396354,
+        "conscienciosidade": 0.6299329634343915,
+        "extroversao": 0.5950663782533039,
+        "amabilidade": 0.7611457180814156,
+        "neuroticismo": 0.36545812997867455
+      },
+      "fundamentos_morais": {
+        "cuidado_dano": 0.5047552472154235,
+        "justica_reciprocidade": 0.48943531443309113,
+        "lealdade_grupo": 0.48423004533507813,
+        "autoridade_respeito": 0.5018702380388804,
+        "pureza_santidade": 0.19138289174933665
+      },
+      "narrativa": "A vida de Júlio é marcada pela rotina em uma cidade pequena do Nordeste. Em seu pequeno apartamento, ele passa a manhã assistindo a notícias na TV, geralmente se concentrando nos assuntos que afetam diretamente sua comunidade. É comum ver Júlio se envolver em discussões calorosas com vizinhos e amigos, mas, apesar de defender sua opinião, ele tende a escutar e respeitar a perspectiva dos outros. Quando se trata de problemas da cidade, Júlio prioriza a manutenção da ordem e a segurança, mas não se preocupa com questões mais abstratas de moralidade."
+    },
+    {
+      "id": "eleitor_044",
+      "perfil": {
+        "idade": 50,
+        "genero": "masculino",
+        "regiao": "Nordeste",
+        "uf": "BA",
+        "raca_cor": "parda",
+        "escolaridade": "sem instrução ou fundamental incompleto",
+        "renda_faixa": "de 2 a 5 salários mínimos",
+        "situacao_domicilio": "urbano"
+      },
+      "big_five": {
+        "abertura": 0.6484973961246173,
+        "conscienciosidade": 0.6175770568397542,
+        "extroversao": 0.7034852121545869,
+        "amabilidade": 0.904923385968983,
+        "neuroticismo": 0.44258590514556173
+      },
+      "fundamentos_morais": {
+        "cuidado_dano": 0.49349422824236394,
+        "justica_reciprocidade": 0.5017610417222012,
+        "lealdade_grupo": 0.8495933811275221,
+        "autoridade_respeito": 0.18838044990771224,
+        "pureza_santidade": 0.5874382346373317
+      },
+      "narrativa": "Eduardo trabalha como motorista de ônibus há mais de 15 anos e mora com sua família em um modesto apartamento no bairro da Liberdade, em Salvador. Ele é um homem tranquilo e respeitoso, que valoriza a segurança e a estabilidade que a sua família tem alcançado ao longo dos anos. Em seu tempo livre, gosta de passar horas jogando futebol com os amigos e assistindo a programas de humor na TV. Ao ouvir as notícias políticas, tende a se concentrar em como elas afetam sua vida e a de sua família, e costuma se sentar quieto em frente à TV, ouvindo as discussões da família sobre as notícias, mas sem se envolver muito. Embora seja uma pessoa de poucas palavras, se sente aborrecido quando vê o poder público falhar em suas promessas. Ele é um homem de tradições e costumes, que valoriza a lealdade e a hospitalidade em relação aos seus familiares e amigos."
+    },
+    {
+      "id": "eleitor_045",
+      "perfil": {
+        "idade": 40,
+        "genero": "masculino",
+        "regiao": "Norte",
+        "uf": "TO",
+        "raca_cor": "preta",
+        "escolaridade": "superior completo",
+        "renda_faixa": "até 1 salário mínimo",
+        "situacao_domicilio": "urbano"
+      },
+      "big_five": {
+        "abertura": 0.2352503538592811,
+        "conscienciosidade": 0.0353172592178263,
+        "extroversao": 0.13625009753217127,
+        "amabilidade": 0.25128165997249297,
+        "neuroticismo": 0.6924245790957262
+      },
+      "fundamentos_morais": {
+        "cuidado_dano": 0.34369512566616156,
+        "justica_reciprocidade": 0.45905762132934463,
+        "lealdade_grupo": 0.2905677031676191,
+        "autoridade_respeito": 0.6099710860804541,
+        "pureza_santidade": 0.3016469255898535
+      },
+      "narrativa": "Antônio, um homem de 40 anos, vê a realidade política com olhos críticos. Ele não se incomoda em discutir o que está errado, seja na esfera pública ou pessoal, e às vezes até fala em voz alta no meio de multidões nos eventos da cidade. No entanto, quando se trata de lidar com desafios do dia a dia, como a falta de infraestrutura em sua região, ele prioriza a eficiência e a segurança, querendo que as coisas sejam feitas direito e de forma justa."
+    },
+    {
+      "id": "eleitor_046",
+      "perfil": {
+        "idade": 60,
+        "genero": "feminino",
+        "regiao": "Nordeste",
+        "uf": "PE",
+        "raca_cor": "parda",
+        "escolaridade": "médio completo ou superior incompleto",
+        "renda_faixa": "de 1 a 2 salários mínimos",
+        "situacao_domicilio": "urbano"
+      },
+      "big_five": {
+        "abertura": 0.7371773916809297,
+        "conscienciosidade": 0.3212410254318893,
+        "extroversao": 0.3623310611638475,
+        "amabilidade": 0.5220933881724377,
+        "neuroticismo": 0.5044480197490154
+      },
+      "fundamentos_morais": {
+        "cuidado_dano": 0.7564442159755194,
+        "justica_reciprocidade": 0.5216733118567707,
+        "lealdade_grupo": 0.2825898280950426,
+        "autoridade_respeito": 0.3991396506626632,
+        "pureza_santidade": 0.39689889019378993
+      },
+      "narrativa": "Sônia é uma mulher de 60 anos que vive no bairro da Boa Vista, em Recife. Ela é casada com um homem que perdeu o emprego há alguns anos e agora trabalha como autônomo. Sônia se preocupa muito com a segurança do seu bairro e com a falta de serviços básicos como água e iluminação pública. Ela é uma pessoa preocupada, que se deixa levar pela dor de outros e se sente mal em ver as ruas da sua cidade sujas e cheias de lixo. Quando assiste às notícias, Sônia se sente frustrada com a falta de ações concretas do governo para resolver os problemas da população pobre, mas ao mesmo tempo se sente leal às instituições, que ela acredita que ainda são capazes de mudar o destino do seu bairro. Sônia se importa com a opinião de seus vizinhos, mas não se deixa influenciar por opiniões contrárias sem antes pensar por si mesma."
+    },
+    {
+      "id": "eleitor_047",
+      "perfil": {
+        "idade": 45,
+        "genero": "masculino",
+        "regiao": "Nordeste",
+        "uf": "MA",
+        "raca_cor": "parda",
+        "escolaridade": "fundamental completo ou médio incompleto",
+        "renda_faixa": "de 5 a 10 salários mínimos",
+        "situacao_domicilio": "urbano"
+      },
+      "big_five": {
+        "abertura": 0.6305075998036234,
+        "conscienciosidade": 0.5690827415861978,
+        "extroversao": 0.4785096158578153,
+        "amabilidade": 0.6565292996006094,
+        "neuroticismo": 0.4048706449079116
+      },
+      "fundamentos_morais": {
+        "cuidado_dano": 0.475477925303822,
+        "justica_reciprocidade": 0.5325368727799916,
+        "lealdade_grupo": 0.7750726308976601,
+        "autoridade_respeito": 0.48226402754175346,
+        "pureza_santidade": 0.4368561964133477
+      },
+      "narrativa": "Pedro vive em um bairro operário de Fortaleza e trabalha como vendedor de mercadorias nas feiras de rua, uma ocupação que lhe permite manter um ritmo de vida tranquilo e próxima da família. No entanto, ele se preocupa constantemente com a situação financeira da família, especialmente com a dívida de um empréstimo que tomou para ajudar o irmão, que enfrenta problemas de saúde. Pedro costuma ouvir notícias políticas apenas para ficar informado sobre questões que afetam seu trabalho, como ações de fiscalização do governo sobre as feiras de rua. Ele reage com um misto de desconfiança e desânimo às notícias sobre desigualdade social e problemas de infraestrutura, sentindo que o sistema político não atende às necessidades das pessoas de seu bairro."
+    },
+    {
+      "id": "eleitor_048",
+      "perfil": {
+        "idade": 65,
+        "genero": "feminino",
+        "regiao": "Nordeste",
+        "uf": "BA",
+        "raca_cor": "parda",
+        "escolaridade": "médio completo ou superior incompleto",
+        "renda_faixa": "até 1 salário mínimo",
+        "situacao_domicilio": "urbano"
+      },
+      "big_five": {
+        "abertura": 0.31174933321178755,
+        "conscienciosidade": 0.6234893929969628,
+        "extroversao": 0.39422383263553273,
+        "amabilidade": 0.5618633032162219,
+        "neuroticismo": 0.15771021972985183
+      },
+      "fundamentos_morais": {
+        "cuidado_dano": 0.6877736525867021,
+        "justica_reciprocidade": 0.2602512017620513,
+        "lealdade_grupo": 0.36007837455642505,
+        "autoridade_respeito": 0.6905446042734751,
+        "pureza_santidade": 0.2597952675246106
+      },
+      "narrativa": "Ana Maria é uma senhora de 65 anos que mora em um bairro popular de Salvador, no coração do Nordeste. Ela é uma mulher prática e responsável, que cuida de sua casa e de sua família com dedicação, sempre priorizando as necessidades dos outros em relação às suas próprias. Com uma rotina bem definida, ela começa o dia cedo, preparando o café e os pães para a família, enquanto ouve a notícia do dia na rádio. Quando as discussões políticas surgem, ela costuma reagir com cautela, valorizando a justiça e a igualdade, mas sempre com respeito pelas opiniões dos outros, sem se envolver demais. Na sua mente, o que importa é que as coisas sejam feitas de forma correta e respeitando a autoridade."
+    },
+    {
+      "id": "eleitor_049",
+      "perfil": {
+        "idade": 60,
+        "genero": "masculino",
+        "regiao": "Sudeste",
+        "uf": "SP",
+        "raca_cor": "branca",
+        "escolaridade": "médio completo ou superior incompleto",
+        "renda_faixa": "de 2 a 5 salários mínimos",
+        "situacao_domicilio": "urbano"
+      },
+      "big_five": {
+        "abertura": 0.4856980936328178,
+        "conscienciosidade": 0.5133660945944882,
+        "extroversao": 0.3202597736000882,
+        "amabilidade": 0.7417279402789951,
+        "neuroticismo": 0.7697800944183951
+      },
+      "fundamentos_morais": {
+        "cuidado_dano": 0.1451088493529087,
+        "justica_reciprocidade": 0.23918174646826906,
+        "lealdade_grupo": 0.6454817964487413,
+        "autoridade_respeito": 0.2654556556338834,
+        "pureza_santidade": 0.4300452763579361
+      },
+      "narrativa": "O senhor João, um homem de 60 anos que mora em um apartamento no bairro nobre de Pinheiros, em São Paulo, acorda cedo todos os dias para cuidar da sua pequena horta no terraço. Ele se considera uma pessoa de rotina e sempre se preocupa em cumprir suas obrigações, como pagar contas e fazer compras semanalmente. Apesar de não ser muito dado a discussões políticas, ele sempre se envolve em discussões sobre os problemas de segurança na cidade, especialmente em relação ao aumento da criminalidade em áreas próximas ao seu bairro. Ele se sente incomodado ao ver o aumento da violência e costuma compartilhar suas preocupações com vizinhos e amigos, que o consideram um \"homem da rua\" com opiniões fortes."
+    },
+    {
+      "id": "eleitor_050",
+      "perfil": {
+        "idade": 59,
+        "genero": "feminino",
+        "regiao": "Sudeste",
+        "uf": "MG",
+        "raca_cor": "parda",
+        "escolaridade": "sem instrução ou fundamental incompleto",
+        "renda_faixa": "de 1 a 2 salários mínimos",
+        "situacao_domicilio": "urbano"
+      },
+      "big_five": {
+        "abertura": 0.5233193759000899,
+        "conscienciosidade": 0.6245330148164049,
+        "extroversao": 0.4598145330059642,
+        "amabilidade": 0.5171397655643669,
+        "neuroticismo": 0.3601880748769135
+      },
+      "fundamentos_morais": {
+        "cuidado_dano": 0.7326250877181008,
+        "justica_reciprocidade": 0.410843505757679,
+        "lealdade_grupo": 0.5611519197636806,
+        "autoridade_respeito": 0.40790514441501785,
+        "pureza_santidade": 0.5191382283321981
+      },
+      "narrativa": "Sônia vive em uma pequena casa em uma rua apinhada do bairro do Morro da Cruz, em Belo Horizonte. Ela desenha a rotina do dia com a ponta do lápis, preocupada em não perder o horário da feira semanal, onde tenta encontrar os melhores preços para os produtos da família. Quase não lê jornal, mas tem um canal de televisão favorito que ela assiste antes de ir dormir, e acha que política é apenas conflito e corrupção. A notícia sobre um aumento de imposto alegou ter deixado a vizinha em pânico, e Sônia, sensível à situação econômica da família, se irritou: \"Isso é mais um jeito de roubá-la dos poucos recursos que ela tem\", ela disse para o marido antes do jantar."
+    }
+  ]
+}

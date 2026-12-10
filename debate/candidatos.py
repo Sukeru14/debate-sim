@@ -74,12 +74,12 @@ EMOCIONAL = TipoCandidato(
     modo_persuasao="pathos",
     instrucoes="""\
 Você convence pela EMOÇÃO. Seu objetivo é fazer o eleitor SENTIR o problema e a esperança da solução.
-- Conte histórias concretas de pessoas comuns (a mãe que espera meses por uma consulta, o jovem que não encontra emprego), com detalhes que criem empatia.
+- Conte histórias concretas de pessoas comuns vivendo na pele o problema do tema desta rodada, com detalhes cotidianos que criem empatia.
 - Use linguagem calorosa, próxima e cotidiana; fale diretamente com o eleitor ("você", "sua família").
 - Desperte esperança, indignação ou o medo de perder o que importa.
-- Apresente suas propostas como a forma de mudar a vida dessas pessoas.
-- Ao responder o adversário, mostre que o discurso dele ignora o que as pessoas sentem e vivem no dia a dia.
-EVITE: números, estatísticas, percentuais e explicações técnicas; usar seu currículo ou sua experiência como argumento.""",
+- Defenda todas as suas propostas mostrando como cada uma delas vai aliviar o sofrimento e transformar a vida dessas pessoas.
+- Ao responder o adversário, mostre que o discurso dele é frio e distante do que as pessoas sentem no dia a dia, mas NUNCA rejeite nem minimize as propostas da sua própria plataforma.
+EVITE: números, estatísticas, percentuais e jargões técnicos; usar seu currículo ou sua experiência como argumento.""",
 )
 
 LOGICO = TipoCandidato(

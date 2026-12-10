@@ -2,7 +2,7 @@
 ETAPA 2: roda os confrontos entre os tipos de candidato, todos com o
 MESMO lote de eleitores (gerado por gerar_personas.py).
 
-    python main.py --personas personas/lote_01.json --rodadas 5
+    python main.py --personas personas/lote_final.json --rodadas 5 --contrabalancear --repeticoes 2
 
 Por padrão roda os 3 confrontos possíveis (emocional x logico,
 emocional x credibilidade, logico x credibilidade). Tudo vai para um
@@ -44,7 +44,7 @@ def main():
     parser.add_argument("--repeticoes", type=int, default=1,
                         help="nº de repetições de cada confronto (a seed muda a cada uma)")
     parser.add_argument("--seed", type=int, default=42)
-    parser.add_argument("--modelo", default="llama3.1:8b")
+    parser.add_argument("--modelo", default="llama3.1:latest")
     parser.add_argument("--temperatura", type=float, default=0.7)
     parser.add_argument("--num-ctx", type=int, default=8192)
     parser.add_argument("--max-rodadas-historico", type=int, default=3,

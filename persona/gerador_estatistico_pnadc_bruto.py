@@ -12,12 +12,9 @@ Posições confirmadas contra um arquivo real de jan/2026 (1-indexadas):
     V2009  pos 104, tam 3   (idade)
     V2010  pos 107, tam 1   (1=branca, 2=preta, 3=amarela, 4=parda, 5=indígena, 9=ignorado)
 
-LIMITAÇÃO: escolaridade (VD3004) e renda (VD4020) não são lidas do
-arquivo -- as posições não foram confirmadas com segurança, e uma posição
-errada daria valores incorretos sem erro aparente. Elas são sorteadas das
-distribuições marginais aproximadas abaixo, independentemente do resto do
-perfil. Para usar dados reais, confirmar as posições no dicionário oficial
-(Documentacao/Variaveis_PNADC_Trimestral.xls).
+Limitação: escolaridade (VD3004) e renda (VD4020) não são lidas do
+arquivo. Elas são sorteadas das distribuições marginais aproximadas
+abaixo, independentemente do resto do perfil.
 """
 
 from dataclasses import dataclass, field

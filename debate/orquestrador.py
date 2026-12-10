@@ -5,9 +5,9 @@ Estrutura fixa de cada rodada:
     mediador pergunta -> abertura do 1º -> abertura do 2º
     -> réplica do 1º -> tréplica do 2º -> eleitores avaliam (em paralelo)
 
-Quem abre alterna a cada rodada: a Lei das Eleições (Lei nº 9.504/1997)
-define a ordem de fala por sorteio, então fixar sempre o mesmo candidato
-criaria uma vantagem de posição que não existe no debate real.
+Quem abre alterna a cada rodada: inspirando-se nos debates televisionados
+brasileiros (previstos na Lei nº 9.504/1997) e para neutralizar a vantagem
+de posição conferida ao primeiro orador em debates multiagente.
 
 O contexto mandado ao modelo é limitado às últimas `max_rodadas_historico`
 rodadas (modelos ~8B perdem instruções de formato em prompts longos). O

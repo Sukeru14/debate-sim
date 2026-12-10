@@ -4,3 +4,4 @@ storage/*.db
 storage/*.txt
 storage/*.csv
 dados/
+analysis/resultados/

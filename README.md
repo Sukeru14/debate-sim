@@ -16,25 +16,24 @@ Big Five e Fundamentos Morais.
 ### 1. Gerar os eleitores
 
 ```bash
-python gerar_personas.py --n 30 --arquivo storage/PNADC_012026.txt --out personas/lote_01.json
+python gerar_personas.py --n 50 --arquivo storage/PNADC_012026.txt --out personas/lote_final.json
 ```
 
 - O perfil (idade, gênero, UF/região, raça/cor, urbano/rural) é sorteado do
   arquivo bruto da PNAD Contínua (FTP do IBGE), com peso amostral.
   Escolaridade e renda vêm de distribuições aproximadas (ver
   docstring de `persona/gerador_estatistico_pnadc_bruto.py`).
-- Alternativa: `--fonte-perfil csv --arquivo recorte.csv` com um recorte
-  extraído via Base dos Dados (`extrair_microdados.py`, exige Google Cloud).
-- Big Five e Fundamentos Morais são **sorteados**, não gerados pelo LLM
-  (`--fonte-tracos independente|correlacionado`). O LLM só escreve a
+- Big Five e Fundamentos Morais são **sorteados** de forma independente
+  (normal truncada em [0, 1]), não gerados pelo LLM. O LLM só escreve a
   narrativa da persona.
 
-O JSON gerado é legível e pode ser editado à mão.
+O JSON gerado é legível e pode ser editado à mão. O lote usado no TCC
+(50 eleitores, seed 42) está em `personas/lote_final.json`.
 
 ### 2. Rodar o experimento
 
 ```bash
-python main.py --personas personas/lote_01.json --rodadas 5
+python main.py --personas personas/lote_final.json --rodadas 5 --contrabalancear --repeticoes 2
 ```
 
 Roda os 3 confrontos com o **mesmo** lote de eleitores e salva tudo em
@@ -48,18 +47,21 @@ Roda os 3 confrontos com o **mesmo** lote de eleitores e salva tudo em
 | `--seed`, `--temperatura`, `--modelo` | configuração do LLM |
 | `--max-rodadas-historico N` | rodadas anteriores enviadas como contexto (0 = todas) |
 
-### 3. Conferir os dados
+### 3. Analisar os resultados
 
 ```bash
-python -m analysis.explorar --db storage/experimento.db
+# análise completa (validação + RQ1 a RQ4 -> CSVs, PNGs e resumo.md)
+python -m analysis.relatorio --db storage/experimento.db
 ```
+
+Gera tabelas `.csv`, figuras `.png` e `resumo.md` em `analysis/resultados/<nome_do_banco>/`.
 
 ## Perguntas de Pesquisa (RQs) do TCC
 
-- **RQ1 (Eficácia persuasiva dos estilos retóricos):** Qual modo de persuasão (*pathos*, *logos* ou *ethos*) apresenta maior eficácia de captação de votos em confrontos diretos sob controle estrito de plataforma?
-- **RQ2 (Alinhamento psicológico e moral):** Como os traços de personalidade (Big Five) e os fundamentos morais modulam a suscetibilidade e a afinidade a cada estilo de argumentação?
-- **RQ3 (Evolução da convicção e volatilidade):** De que maneira o avanço das rodadas afeta a estabilidade do voto e a evolução da certeza/confiança reportada pelos eleitores?
-- **RQ4 [Foco em Computação/Modelagem] (Previsibilidade e Robustez):** As características dos eleitores são preditivas da escolha final e da propensão à mudança de voto? Os resultados da simulação são consistentes frente a variações estocásticas do LLM e alternância de ordem/rótulo?
+- **RQ1 (Eficácia persuasiva dos estilos retóricos):** Qual modo de persuasão (*pathos*, *logos* ou *ethos*) apresenta maior eficácia de captação e retenção de votos em confrontos diretos sob controle estrito de plataforma e biografia?
+- **RQ2 (Alinhamento psicológico e moral):** Como os traços de personalidade (Big Five) e os fundamentos morais (MFT) modulam a suscetibilidade e a afinidade dos eleitores simulados a cada estilo de argumentação?
+- **RQ3 (Evolução da convicção e volatilidade):** De que maneira o avanço das rodadas temáticas afeta a estabilidade da intenção de voto e a evolução do grau de confiança reportado pelos eleitores?
+- **RQ4 (Previsibilidade e robustez da modelagem):** As características sociodemográficas e psicométricas das personas são preditivas da escolha final e da propensão à mudança de voto? Os resultados da simulação mostram-se consistentes frente a variações estocásticas do LLM e ao contrabalanceamento de ordem e rótulo dos candidatos?
 
 ## Desenho experimental
 
@@ -85,8 +87,9 @@ mediador pergunta (tema fixo) -> abertura do 1º -> abertura do 2º
   -> réplica do 1º -> tréplica do 2º -> eleitores avaliam (em paralelo)
 ```
 
-- Quem abre alterna a cada rodada, porque a Lei 9.504/1997 define a ordem
-  de fala por sorteio.
+- Quem abre alterna a cada rodada, inspirando-se nos debates
+  televisionados brasileiros (Lei nº 9.504/1997) e neutralizando a
+  vantagem do primeiro orador.
 - Todos os eleitores começam indecisos (rodada 0, gravada sem chamar o LLM).
 - O eleitor recebe o debate recente e a própria intenção/confiança da
   rodada anterior, e devolve `intencao_voto`, `confianca` e `justificativa`.
@@ -114,22 +117,21 @@ llm/client.py              cliente Ollama (texto e JSON validado)
 debate/candidatos.py       tipos de candidato, trajetória e plataforma
 debate/agentes.py          mediador, candidato, eleitor (prompts)
 debate/orquestrador.py     loop de rodadas
-persona/                   perfil (PNAD bruta ou CSV) e traços subjetivos
+persona/                   perfil (PNAD bruta) e traços subjetivos
 storage/db.py              SQLite
-analysis/explorar.py       carregamento dos dados para análise
-extrair_microdados.py      (opcional) recorte da PNAD via Base dos Dados
+analysis/                  validação e análise das 4 RQs (relatorio.py, rq1..rq4)
+personas/lote_final.json   lote de 50 eleitores usado no TCC
 ```
 
 ## Limitações conhecidas
 
 1. Escolaridade e renda são sorteadas de forma independente do resto do
-   perfil (caminho da PNAD bruta).
-2. Os traços subjetivos não dependem do perfil demográfico; a matriz de
-   correlação da versão correlacionada é ilustrativa.
+   perfil.
+2. Os traços subjetivos são independentes entre si e do perfil
+   demográfico.
 3. O candidato `logico` usa números estimados pelo próprio modelo, e não
    dados reais.
-4. Modelos ~8B podem ser pouco sensíveis a nuances de persona. Vale
-   rodar um teste de sensibilidade com personas de traços opostos.
+4. Modelos ~8B podem ser pouco sensíveis a nuances de persona.
 5. Mesmo com seed fixa, avaliar eleitores em paralelo pode tornar a saída
    do Ollama não determinística. Para reprodutibilidade estrita, usar
    `--workers 1`.

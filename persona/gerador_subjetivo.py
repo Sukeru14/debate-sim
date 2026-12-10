@@ -7,9 +7,7 @@ personalidade a partir do perfil demográfico tende a produzir estereótipos
 e a colapsar a variância real que existe dentro de cada grupo. O LLM só
 escreve a narrativa que dá voz à combinação perfil + traços.
 
-Esta versão sorteia os 10 traços de forma independente entre si e do
-perfil. Ver gerador_subjetivo_correlacionado.py para a versão com a
-estrutura de correlação da literatura.
+Os 10 traços são sorteados de forma independente entre si e do perfil.
 """
 
 from dataclasses import dataclass, field

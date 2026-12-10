@@ -19,7 +19,7 @@ import requests
 
 @dataclass
 class ConfigLLM:
-    modelo: str = "llama3.1:8b"
+    modelo: str = "llama3.1:latest"
     host: str = "http://localhost:11434"
     temperatura: float = 0.7
     seed: int | None = None
