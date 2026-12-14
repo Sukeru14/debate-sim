@@ -5,3 +5,4 @@ storage/*.txt
 storage/*.csv
 dados/
 analysis/resultados/
+.pytest_cache/

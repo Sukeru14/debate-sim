@@ -1,14 +1,32 @@
 # Simulação de debate eleitoral com agentes LLM
 
+![testes](https://github.com/Sukeru14/debate-sim/actions/workflows/tests.yml/badge.svg)
+
+*Multi-agent LLM simulation of a Brazilian TV election debate. Two candidate agents (emotional, logical or credibility-based rhetoric) debate under a moderator while 50 synthetic voters, built from real census microdata (IBGE PNAD Contínua) plus Big Five and Moral Foundations traits, update their vote intention every round. Runs locally on Llama 3.1 8B through Ollama; results are stored in SQLite and analysed with pandas, statsmodels and scikit-learn. Undergraduate thesis (Computer Science, UFRRJ, 2026).*
+
 Dois candidatos debatem, um mediador faz as perguntas e N eleitores
 simulados assistem e atualizam a intenção de voto a cada rodada. Os
 eleitores combinam perfil sociodemográfico real (PNAD Contínua/IBGE),
 Big Five e Fundamentos Morais.
 
+```mermaid
+flowchart LR
+    PNAD[(PNAD Contínua)] --> G[gerar_personas.py]
+    G --> P[50 eleitores<br/>perfil + Big Five + MFT]
+    M[Mediador] --> C1[Candidato 1]
+    M --> C2[Candidato 2]
+    C1 <--> C2
+    C1 --> E[Eleitores avaliam<br/>em paralelo]
+    C2 --> E
+    P --> E
+    E --> DB[(SQLite)]
+    DB --> A[analysis/<br/>RQ1 a RQ4]
+```
+
 ## Pré-requisitos
 
 1. Python 3.10+
-2. [Ollama](https://ollama.com) rodando (`ollama serve`) com o modelo: `ollama pull llama3.1:8b`
+2. [Ollama](https://ollama.com) rodando (`ollama serve`) com o modelo: `ollama pull llama3.1:8b` (o padrão do código é `llama3.1:latest`, que no Ollama aponta para a mesma versão 8B)
 3. `pip install -r requirements.txt`
 
 ## Pipeline
@@ -55,6 +73,15 @@ python -m analysis.relatorio --db storage/experimento.db
 ```
 
 Gera tabelas `.csv`, figuras `.png` e `resumo.md` em `analysis/resultados/<nome_do_banco>/`.
+
+### 4. Testes
+
+```bash
+pip install pytest
+pytest -q tests
+```
+
+Os testes usam um LLM falso, então não precisam do Ollama: cobrem a validação do JSON dos eleitores, as novas tentativas do cliente, a leitura do lote de personas e um debate completo de 2 rodadas gravado no SQLite. Rodam no GitHub Actions a cada push.
 
 ## Perguntas de Pesquisa (RQs) do TCC
 
@@ -121,6 +148,7 @@ persona/                   perfil (PNAD bruta) e traços subjetivos
 storage/db.py              SQLite
 analysis/                  validação e análise das 4 RQs (relatorio.py, rq1..rq4)
 personas/lote_final.json   lote de 50 eleitores usado no TCC
+tests/                     testes com LLM falso (sem Ollama)
 ```
 
 ## Limitações conhecidas
